@@ -659,6 +659,12 @@ Two private trees, never published, because they describe different things:
   referenced by name (`secret:<name>`); their values are redacted from events,
   handoffs, action journal entries and generated artifacts.
 
+## Sponsor
+
+Sponsoring ACE helps keep the package format documented and test new workflow examples. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
