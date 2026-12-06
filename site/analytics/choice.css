@@ -1,0 +1,21 @@
+.site-analytics-choice:not([hidden]) {
+  display: block;
+  margin: 1.5rem auto 0;
+  max-width: min(88vw, 56rem);
+  padding: 0.75rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 0.375rem;
+  font: 0.9rem/1.5 system-ui, sans-serif;
+}
+.site-analytics-choice p { margin: 0 0 0.5rem; }
+.site-analytics-choice p:empty { display: none; }
+.site-analytics-choice button {
+  appearance: auto;
+  background: Canvas;
+  color: CanvasText;
+  border: 1px solid CanvasText;
+  padding: 0.4rem 0.65rem;
+  border-radius: 0.25rem;
+  margin: 0 0.5rem 0.5rem 0;
+  cursor: pointer;
+}
