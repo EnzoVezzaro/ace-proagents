@@ -1,0 +1,15 @@
+{
+  "name": "ace-proagents-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node analytics/build.mjs",
+    "test": "node --test analytics/*.test.mjs"
+  },
+  "dependencies": {
+    "posthog-js": "1.457.11"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
